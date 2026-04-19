@@ -1,0 +1,7 @@
+# Mini NOC — Dependencias Python
+# Instala con: pip install -r requirements.txt
+
+flask>=3.0.0        # Servidor web y API REST
+ping3>=4.0.3        # Ping real a dispositivos de red
+psutil>=5.9.0       # Métricas del sistema y tráfico de red
+colorama>=0.4.6     # Colores en la terminal (Windows/Linux/Mac)
